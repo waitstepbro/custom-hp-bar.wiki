@@ -16,12 +16,6 @@ with.
 Its max HP is missing from the bundled table, or it is a scaled minion in a team. See
 [HP numbers](HP-numbers).
 
-## A boss's bar turned blue, or a second bar appeared underneath
-
-Blue means the bar is showing a **shield** rather than hitpoints; a second bar beneath is the timer
-for a **special attack winding up**. Both are on by default with their own colour in NPC Bar — Info
-- see [Shield and charge bars](Shield-and-charge-bars).
-
 ## The game's own health bar is still showing
 
 **Behavior — Hide Native Health Bar** covers hitpoint bars only, so a native bar tracking a mechanic
