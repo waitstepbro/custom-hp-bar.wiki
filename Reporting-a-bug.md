@@ -15,5 +15,5 @@ Bugs and feature requests both go to
 
 ## Requesting a feature
 
-Say what you want on screen and when it should appear. An annotated screenshot beats a paragraph of
+Say what you want to see on screen and when it should appear. An annotated screenshot beats a paragraph of
 description.
