@@ -48,22 +48,6 @@ See [Overhead replacement](Overhead-replacement) for why these exist at all.
 See [Shield and charge bars](Shield-and-charge-bars) for how these work.
 
 - **Doom's shield strength is derived from damage**, because the game never transmits it. Anything
-  that hides a hitsplat from the plugin - joining a delve mid-shield, for instance - leaves the
-  number reading high until the next shield begins.
-- **Doom's charge length was measured at delves 1-3.** If the wind-up scales deeper than that, the
-  fill finishes slightly early or late there.
-- **Yama's phase-3 flares appear to spawn part-damaged**, so a flare's HP can read high until it
-  takes a hit. Their charge bars are unaffected.
-  ([issue #31](https://github.com/waitstepbro/custom-hp-bar/issues/31))
+  that hides a hitsplat from the plugin leaves the number reading high until the next shield begins.
 - **Shield and charge bars cover only the listed encounters.** Any other boss with a shield or a
   wind-up draws a normal HP bar, and the game's own bar for that mechanic stays visible.
-
-## Not verified in game
-
-Implemented and believed correct, but never watched live. A clip of any of these is worth an issue.
-
-- **ToA scaling in a real team.** The party-size term has only ever been exercised solo.
-- **Other players' redrawn hitsplats.** Every capture so far has been the local player's.
-- **NPCs whose Attack option can be hidden** - Kraken, dormant Vorkath, the skilling bosses. These
-  are out-of-combat states with no bar to lose, and their fighting forms are covered, but the
-  behaviour has not been confirmed in game.
