@@ -7,6 +7,9 @@ configured in **NPC Bar — Info**.
 | Shield Bar Color | Fill colour for that stretch | Blue |
 | Show Charge Bar | Draws a second bar beneath the NPC's while it winds up a special attack | On |
 | Charge Bar Color | Fill colour of the charge bar | Gold |
+| Charge Bar Width | Width in pixels; 0 matches the NPC bar | 0 |
+| Charge Bar Height | Height in pixels; 0 matches the NPC bar | 0 |
+| Charge Bar Gap | Pixels between the NPC's bar and the charge bar | 0 |
 
 ## Shield bar
 
@@ -28,6 +31,9 @@ disappears when the charge ends.
 
 The fill length is set per encounter, and the bar ends early if the wind-up is interrupted or the
 NPC dies.
+
+It takes the NPC bar's size unless you set its own width, height or gap - the game's charge bars
+are usually wider than the health bar they sit under.
 
 ## With other settings
 
