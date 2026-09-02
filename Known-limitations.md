@@ -1,5 +1,3 @@
-# Known limitations
-
 Things the plugin does not do, or does imperfectly, that are already understood. If you hit one of
 these there is no need to file an issue.
 
