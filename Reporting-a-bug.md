@@ -1,5 +1,3 @@
-# Reporting a bug
-
 Bugs and feature requests both go to
 [Issues](https://github.com/waitstepbro/custom-hp-bar/issues). Check
 [Troubleshooting](Troubleshooting) and [Known limitations](Known-limitations) first.
