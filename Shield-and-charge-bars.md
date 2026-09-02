@@ -9,7 +9,7 @@ configured in **NPC Bar — Info**.
 | Charge Bar Color | Fill colour of the charge bar | Gold |
 | Charge Bar Width | Width in pixels; 0 matches the NPC bar | 0 |
 | Charge Bar Height | Height in pixels; 0 matches the NPC bar | 0 |
-| Charge Bar Gap | Pixels between the NPC's bar and the charge bar | 0 |
+| Charge Bar Gap | Pixels between the NPC's bar and the charge bar; widened when status icons need the room | 0 |
 
 ## Shield bar
 
