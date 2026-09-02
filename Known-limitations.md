@@ -1,8 +1,7 @@
 # Known limitations
 
 Things the plugin does not do, or does imperfectly, that are already understood. If you hit one of
-these there is no need to file an issue - though a live capture of anything in
-[Not verified in game](#not-verified-in-game) is genuinely useful.
+these there is no need to file an issue.
 
 ## Bars and numbers
 
