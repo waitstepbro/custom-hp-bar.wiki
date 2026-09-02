@@ -31,7 +31,7 @@ Layout runs bottom to top: bar and name, skull, prayer icon.
 
 - **Vertical Offset does not move chat text**, so it changes the gap between bar and text rather
   than the text's position.
-- **One set of overhead icons is drawn per tile**, owned by the tile owner. Your own always draw.
+- **One set of overhead icons is drawn per tile**, owned by the tile owner. Your own always draws.
 - **Hotkeys leave overheads alone** - Toggle Names and Toggle HP Bars hide names and bars only.
 - **Turning Show for Self off** hands your overheads straight back to the client.
 
