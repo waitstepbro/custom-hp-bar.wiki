@@ -87,6 +87,22 @@ that is stacking engaging, not a glitch.
 **NPC Bar — Info — Show Weakness Icon** is off by default. With it on, nothing is drawn for an NPC
 with no known elemental weakness, which is most of them.
 
+## Another player's prayer icon or skull is missing in a crowd
+
+By design: when players share a tile, only one set of overhead icons is drawn, owned by the earliest
+arrival that has one, so a stack does not become a wall of overlapping icons. Your own icons always
+draw. See [Overhead replacement](Overhead-replacement).
+
+## Hitsplats or chat text look slightly different
+
+They are being redrawn by the plugin rather than the client. Hiding a player's health bar hides
+their whole overhead bundle - icon, skull, hitsplats and chat text with it - so the plugin draws its
+own copies, matching the game's sprites, fonts, four-splat diamond and chat position. Turning off
+**Show for Self** hands your own overheads straight back to the client.
+
+Chat text keeps the position the game gives it, so **Vertical Offset** changes the gap between your
+bar and your chat text without moving the text itself.
+
 ## The bar drifts up and down during attack animations
 
 Known limitation. Bars anchor to the actor's model height, and some attack animations change it, so

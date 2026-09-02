@@ -11,6 +11,7 @@ optional Prayer, special attack and run energy bars beneath your own.
 | See every setting and its default | [Settings reference](https://github.com/waitstepbro/custom-hp-bar#configuration) in the README |
 | Understand the shield and charge bars | [Shield and charge bars](Shield-and-charge-bars) |
 | Know which bosses the HP numbers cover | [Boss and mechanic support](Boss-and-mechanic-support) |
+| Know why my hitsplats and chat text are redrawn | [Overhead replacement](Overhead-replacement) |
 | Work out why something looks wrong | [Troubleshooting](Troubleshooting) |
 | Report a bug or request a feature | [Reporting a bug](Reporting-a-bug) |
 
@@ -48,6 +49,12 @@ anchor above the actor, which is why a stack of them stays lined up as an actor 
 rather than drawn on top of each other, and by default anything standing on your own tile gives way
 to your bar entirely.
 
+**Some of what you see above a player is redrawn rather than the client's own.** The client treats a
+player's health bar, prayer icon, skull, hitsplats and overhead chat text as one bundle that can
+only be hidden together, so replacing the bar means redrawing the other four - which the plugin
+does, matching the game's own sprites, fonts and layout. See
+[Overhead replacement](Overhead-replacement).
+
 ## What it does that the native bar does not
 
 - Shows an NPC's **exact current HP** rather than a coarse ratio, where the max HP is known.
@@ -60,3 +67,5 @@ to your bar entirely.
 - Tints the bar and shows an icon for **poison, venom, burn, bleed, disease and corruption**.
 - Marks **aggressive monsters** and an NPC's **elemental weakness**, and greys out bars whose loot
   another player has already claimed on an Ironman account.
+- Redraws the **prayer icon, skull, hitsplats and overhead chat text** it has to hide, and draws
+  only one icon set per tile so a crowd does not turn into a wall of overlapping icons.

@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Shield and charge bars](Shield-and-charge-bars)
 - [Boss and mechanic support](Boss-and-mechanic-support)
+- [Overhead replacement](Overhead-replacement)
 - [Troubleshooting](Troubleshooting)
 - [Reporting a bug](Reporting-a-bug)
 
