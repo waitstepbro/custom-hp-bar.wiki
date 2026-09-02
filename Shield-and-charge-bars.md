@@ -27,7 +27,7 @@ beneath the NPC's fills from empty to full in **Charge Bar Color**, carries no n
 disappears when the charge ends.
 
 The fill length is set per encounter, and the bar ends early if the wind-up is interrupted or the
-NPC leaves.
+NPC dies.
 
 ## With other settings
 
