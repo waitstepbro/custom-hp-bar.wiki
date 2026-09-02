@@ -1,5 +1,3 @@
-# Overhead replacement
-
 ## Why
 
 The client draws a player's health bar, prayer icon, skull, hitsplats and overhead chat text as one
