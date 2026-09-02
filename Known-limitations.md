@@ -3,6 +3,8 @@ these there is no need to file an issue.
 
 ## Bars and numbers
 
+- **An NPC's HP is unknown until it is hit in view.** One damaged off screen, or before you
+  arrived, reads full until the next hit lands where the plugin can see it.
 - **Other players' bars are percent-only.** The game never sends another player's max HP.
 - **An NPC missing from the bundled max HP table shows a percentage.** Missing NPCs are worth
   reporting.
