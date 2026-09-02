@@ -13,6 +13,7 @@ optional Prayer, special attack and run energy bars beneath your own.
 | Know which bosses the HP numbers cover | [Boss and mechanic support](Boss-and-mechanic-support) |
 | Know why my hitsplats and chat text are redrawn | [Overhead replacement](Overhead-replacement) |
 | Work out why something looks wrong | [Troubleshooting](Troubleshooting) |
+| Check whether something is a known gap | [Known limitations](Known-limitations) |
 | Report a bug or request a feature | [Reporting a bug](Reporting-a-bug) |
 
 The README lists every setting with its default, and it ships in the same commit as the code, so it

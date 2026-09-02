@@ -5,6 +5,7 @@
 - [Boss and mechanic support](Boss-and-mechanic-support)
 - [Overhead replacement](Overhead-replacement)
 - [Troubleshooting](Troubleshooting)
+- [Known limitations](Known-limitations)
 - [Reporting a bug](Reporting-a-bug)
 
 ---

@@ -115,6 +115,8 @@ anchor there is, which works because a flare charges from the instant it exists 
 
 ## Known limits
 
+Part of the full list on [Known limitations](Known-limitations).
+
 - Only the encounters listed above are covered. Any other boss with a shield or a wind-up draws a
   normal HP bar, and the game's own bar for the mechanic stays visible.
 - Doom's shield is derived from damage, so anything that hides a hitsplat from the plugin - joining

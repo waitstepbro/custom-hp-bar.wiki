@@ -2,7 +2,8 @@
 
 Bugs and feature requests both go to
 [Issues](https://github.com/waitstepbro/custom-hp-bar/issues). Check
-[Troubleshooting](Troubleshooting) first - several common reports are settings rather than bugs.
+[Troubleshooting](Troubleshooting) first - several common reports are settings rather than bugs -
+and [Known limitations](Known-limitations), which lists the gaps that are already understood.
 
 ## What to include
 

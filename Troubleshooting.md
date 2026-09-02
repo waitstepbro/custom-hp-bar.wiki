@@ -110,4 +110,6 @@ the bar, name, icon and hitsplats all bob together for the duration.
 
 ## Nothing above helped
 
-Open an issue with the details in [Reporting a bug](Reporting-a-bug).
+Check [Known limitations](Known-limitations) - it lists the gaps that are already understood, so you
+can tell a known one from something worth reporting. Otherwise, open an issue with the details in
+[Reporting a bug](Reporting-a-bug).

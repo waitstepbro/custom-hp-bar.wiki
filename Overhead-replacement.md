@@ -69,6 +69,8 @@ moves it.
 - **Turning the plugin off restores everything instantly.** Suppression is live, not a saved
   setting, so unticking Show for Self hands your overheads straight back to the client.
 
-## Known limitation
+## Known limitations
 
-The status-effect icon row can collide with overhead chat text when both are showing at once.
+The status-effect icon row can collide with overhead chat text when both are showing at once, and a
+hitsplat can change slot in the diamond when an older one expires. Full list on
+[Known limitations](Known-limitations).
