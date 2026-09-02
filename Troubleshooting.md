@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Setting names are given as **Section — Setting**, matching the plugin's settings panel.
 
 ## No bar over other players
