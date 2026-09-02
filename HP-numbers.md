@@ -1,5 +1,3 @@
-# HP numbers
-
 ## Where the number comes from
 
 The game sends a bar's ratio rather than hitpoints, so the plugin multiplies that ratio by a bundled
