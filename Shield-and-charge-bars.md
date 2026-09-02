@@ -1,5 +1,3 @@
-# Shield and charge bars
-
 Two mechanics a hitpoints bar cannot show. Both are on by default, apply to NPCs only, and are
 configured in **NPC Bar — Info**.
 
