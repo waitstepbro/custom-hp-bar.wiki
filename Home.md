@@ -8,16 +8,13 @@ optional Prayer, special attack and run energy bars beneath your own.
 
 | I want to | Go to |
 |---|---|
-| See every setting and its default | [Settings reference](https://github.com/waitstepbro/custom-hp-bar#configuration) in the README |
+| See every setting and its default | [Settings reference](https://github.com/waitstepbro/custom-hp-bar#configuration) |
 | Understand the shield and charge bars | [Shield and charge bars](Shield-and-charge-bars) |
 | Know which bosses the HP numbers cover | [Boss and mechanic support](Boss-and-mechanic-support) |
 | Know why my hitsplats and chat text are redrawn | [Overhead replacement](Overhead-replacement) |
 | Work out why something looks wrong | [Troubleshooting](Troubleshooting) |
-| Check whether something is a known gap | [Known limitations](Known-limitations) |
+| Check whether a behaviour is intended | [Known limitations](Known-limitations) |
 | Report a bug or request a feature | [Reporting a bug](Reporting-a-bug) |
-
-The README lists every setting with its default, and it ships in the same commit as the code, so it
-is always the accurate one. These pages explain the things a settings table cannot.
 
 ## Getting started
 
@@ -28,33 +25,31 @@ is always the accurate one. These pages explain the things a settings table cann
 
 ## How the overlay works
 
-**Three independent style profiles.** NPCs get one, you get one, other players get a third. NPC
-bars are configured entirely on their own. Your bar and other players' bars share size, shape,
-border and font - so a party does not need two sets of the same numbers - but keep separate colours,
-gradient, background, text colour, opacity, damage trail and vertical offset. That is why the
-settings panel has both a **Player Bar** and an **Other Player Bar** section.
+**Three independent style profiles.** NPCs get one, you get one, other players get a third. NPC bars
+are configured entirely on their own. Your bar and other players' bars share size, shape, border and
+font, but keep separate colours, gradient, background, text colour, opacity, damage trail and
+vertical offset. That is why the settings panel has both a **Player Bar** and an **Other Player
+Bar** section.
 
 **A bar appears when the actor is tracked.** Normally that means combat: you attack something, or
 something attacks you. Each **Always Show** setting lifts that requirement for one group, so you can
 have bars over every attackable NPC, every visible player, or your own character at all times.
 
 **A bar lingers after combat ends.** **Persist Duration** keeps the last known HP on screen for a
-few seconds after tracking stops, rather than blinking out the instant a fight does. NPCs and
-players have their own duration, and 0 means hide immediately.
+few seconds after tracking stops. NPCs and players have their own duration, and 0 hides the bar
+immediately.
 
-**Bars are drawn, not moved.** Everything the plugin puts on screen - bar, name, combat level,
-status icons, weakness icon, hitsplats, overhead prayer icon and chat text - hangs off the same
-anchor above the actor, which is why a stack of them stays lined up as an actor moves.
+**Everything hangs off one anchor.** Bar, name, combat level, status icons, weakness icon,
+hitsplats, prayer icon and chat text all position from the same point above the actor, so the whole
+group stays lined up as they move.
 
 **Actors sharing a tile stack instead of overlapping.** Their bars and names are offset vertically
 rather than drawn on top of each other, and by default anything standing on your own tile gives way
-to your bar entirely.
+to your bar.
 
-**Some of what you see above a player is redrawn rather than the client's own.** The client treats a
-player's health bar, prayer icon, skull, hitsplats and overhead chat text as one bundle that can
-only be hidden together, so replacing the bar means redrawing the other four - which the plugin
-does, matching the game's own sprites, fonts and layout. See
-[Overhead replacement](Overhead-replacement).
+**Some overheads are redrawn, not the client's own.** A player's health bar, prayer icon, skull,
+hitsplats and chat text can only be hidden as one bundle, so replacing the bar means redrawing the
+other four. See [Overhead replacement](Overhead-replacement).
 
 ## What it does that the native bar does not
 
@@ -68,5 +63,4 @@ does, matching the game's own sprites, fonts and layout. See
 - Tints the bar and shows an icon for **poison, venom, burn, bleed, disease and corruption**.
 - Marks **aggressive monsters** and an NPC's **elemental weakness**, and greys out bars whose loot
   another player has already claimed on an Ironman account.
-- Redraws the **prayer icon, skull, hitsplats and overhead chat text** it has to hide, and draws
-  only one icon set per tile so a crowd does not turn into a wall of overlapping icons.
+- Draws **one set of overhead icons per tile**, so a crowd does not become a wall of icons.
