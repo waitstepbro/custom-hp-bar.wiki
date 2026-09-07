@@ -11,7 +11,7 @@ client's own.
 
 | Actor | Native overhead hidden when |
 |---|---|
-| You | **Player Bar — Style — Show for Self** is on |
+| You | **Player Bar — Style — Show Bar** is not set to Never |
 | Another player | They are tracked in combat, covered by an always-show setting, or carrying a skull or prayer icon |
 | A blacklisted player | Never |
 | NPCs | Never - only the bar sprites are hidden |
@@ -33,6 +33,6 @@ Layout runs bottom to top: bar and name, skull, prayer icon.
   than the text's position.
 - **One set of overhead icons is drawn per tile**, owned by the tile owner. Your own always draws.
 - **Hotkeys leave overheads alone** - Toggle Names and Toggle HP Bars hide names and bars only.
-- **Turning Show for Self off** hands your overheads straight back to the client.
+- **Setting Show Bar to Never** hands your overheads straight back to the client.
 
 See also: [Known limitations](Known-limitations).

@@ -9,8 +9,8 @@ that table shows a percentage instead.
 ## Scaled encounters
 
 Where an encounter scales monster HP by difficulty, path and party size, the plugin applies the same
-scaling, so the number matches the instance you are in. In a team, minions fall back to a percentage
-because their scaling is not documented; bosses keep their number.
+scaling, so the number matches the instance you are in. Minions take the same party scaling as the
+boss, so they keep a number in a team.
 
 ## Other players
 
@@ -23,7 +23,7 @@ The game never sends another player's max HP, so their bars are percent-only.
 | Max HP | ~4,100 NPC ids | The HP number on NPC bars |
 | Elemental weakness | 1,762 NPCs | The surge icon and weakness percentage |
 | Known-aggressive monsters | 2,831 ids | Aggressive name, bar colour and icon |
-| Pets | 445 ids | The Show Pet Names toggle |
+| Pets | 445 ids | Hiding a pet's bar and name |
 
 Aggression is one answer per monster, so a monster aggressive in one location and tolerant in
 another is marked the same way everywhere.

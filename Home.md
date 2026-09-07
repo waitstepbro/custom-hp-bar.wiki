@@ -11,17 +11,19 @@ attack and run energy bars beneath your own.
 | See every setting and its default | [Settings reference](https://github.com/waitstepbro/custom-hp-bar#configuration) |
 | Understand where the HP number comes from | [HP numbers](HP-numbers) |
 | Understand the shield and charge bars | [Shield and charge bars](Shield-and-charge-bars) |
+| Change how names and combat levels are coloured | [Names and levels](Names-and-levels) |
 | Know why my hitsplats and chat text are redrawn | [Overhead replacement](Overhead-replacement) |
 | Work out why something looks wrong | [Troubleshooting](Troubleshooting) |
 | Check whether a behaviour is intended | [Known limitations](Known-limitations) |
 | Report a bug or request a feature | [Reporting a bug](Reporting-a-bug) |
+| Find a setting that moved or vanished in 2.1.0 | [Updating to 2.1.0](Updating-to-2.1.0) |
 
 ## Getting started
 
 1. Install **Custom HP Bar** from the RuneLite Plugin Hub.
 2. Your own bar and NPC bars are on by default; other players' bars are off.
-3. The game's own overhead bar is hidden by default - turn off **Hide Native Health Bar** in
-   Behavior to get it back.
+3. The game's own overhead bar is hidden by default - turn off **Hide Native Bar** in Behavior &
+   Hotkeys to get it back.
 
 ## How the overlay works
 
@@ -46,3 +48,6 @@ attack and run energy bars beneath your own.
 - Restore previews on hovered food, Prayer restores and Stamina potions.
 - Status tints and icons for poison, venom, burn, bleed, disease and corruption.
 - Aggressive-monster marking, elemental weakness icons, and the Ironman shared-loot grey-out.
+- A damage trail behind the bar, and a fade-out when an NPC dies.
+- [Combat levels and level-based colouring](Names-and-levels) for NPCs and other players, friend
+  highlighting, and name blacklists.

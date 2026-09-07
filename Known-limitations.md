@@ -8,8 +8,6 @@ these there is no need to file an issue.
 - **Other players' bars are percent-only.** The game never sends another player's max HP.
 - **An NPC missing from the bundled max HP table shows a percentage.** Missing NPCs are worth
   reporting.
-- **Scaled minions show a percentage in a team**, because their scaling is not documented. Bosses
-  keep their number.
 - **Aggression is one answer per monster**, so one aggressive in a single location is marked
   everywhere.
 - **The Ironman grey-out is inferred** from another player's hitsplats and the game's no-loot

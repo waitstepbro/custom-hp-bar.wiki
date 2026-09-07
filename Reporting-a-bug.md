@@ -9,7 +9,7 @@ Bugs and feature requests both go to
 - **Account type** - Ironman matters, since the shared-loot grey-out only runs there.
 - **Where it happened** - the NPC or boss name, and the raid or instance if it was one.
 - **What you expected, and what you saw instead.** One sentence each is plenty.
-- **Any settings changed from their defaults**, including whether Hide Native Health Bar was on.
+- **Any settings changed from their defaults**, including whether Hide Native Bar was on.
 - **A screenshot, or a clip for anything about timing.** Bars that linger, drain, fade or flicker
   cannot be judged from a still frame.
 
